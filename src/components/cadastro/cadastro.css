@@ -1,0 +1,136 @@
+:root {
+  --oliva: #6B8E23;
+  --oliva-claro: #A3B18A;
+  --bg: #F6F7F3;
+  --texto: #2E2E2E;
+  --branco: #ffffff;
+  --erro: #D9534F;
+  --sucesso: #4CAF50;
+}
+
+/* Container */
+.cadastro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: var(--bg);
+}
+
+/* Card */
+.cadastro-card {
+  background: var(--branco);
+  border: 1px solid var(--oliva-claro);
+  border-radius: 14px;
+  padding: 32px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* Título */
+.cadastro-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--oliva);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.cadastro-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+/* Form */
+.cadastro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--oliva);
+}
+
+.form-input {
+  padding: 12px 14px;
+  border: 1px solid var(--oliva-claro);
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-input:focus {
+  border-color: var(--oliva);
+  box-shadow: 0 0 0 3px rgba(107,142,35,0.15);
+}
+
+/* Botão */
+.submit-button {
+  margin-top: 10px;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--oliva);
+  color: white;
+  transition: 0.2s;
+}
+
+.submit-button:hover {
+  background: #5F7D1F;
+}
+
+/* Mensagens */
+.message {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-top: 16px;
+  text-align: center;
+}
+
+.message.success {
+  background: rgba(76,175,80,0.15);
+  color: var(--sucesso);
+}
+
+.message.error {
+  background: rgba(217,83,79,0.15);
+  color: var(--erro);
+}
+
+/* Rodapé */
+.cadastro-footer {
+  margin-top: 24px;
+  text-align: center;
+  padding-top: 16px;
+  border-top: 1px solid #ddd;
+}
+
+.login-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  color: var(--oliva);
+  border: 1px solid var(--oliva);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.login-link:hover {
+  background: var(--oliva);
+  color: white;
+}

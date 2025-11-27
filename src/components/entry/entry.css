@@ -1,0 +1,252 @@
+:root {
+  --oliva: #6B8E23;
+  --oliva-claro: #A3B18A;
+  --bg: #F4F5F0;
+  --card-bg: #ffffff;
+  --card-border: #d7ddc3;
+  --texto: #444;
+  --texto-sec: #777;
+  --erro: #d9534f;
+  --sucesso: #4CAF50;
+}
+
+
+.entry-form-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  animation: slideDown 0.25s ease;
+  transition: 0.2s;
+}
+
+.entry-form-card:hover {
+  border-color: var(--oliva);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.10);
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+.entry-form-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--oliva);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid var(--oliva);
+}
+
+
+.entry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--texto-sec);
+  letter-spacing: 1px;
+}
+
+
+.form-input,
+.form-textarea {
+  padding: 12px 14px;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--texto);
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: var(--oliva);
+  box-shadow: 0 0 0 3px rgba(107,142,35,0.18);
+  outline: none;
+}
+
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 16px;
+  border-top: 1px solid var(--card-border);
+}
+
+.cancel-button {
+  padding: 10px 22px;
+  border: 1px solid var(--oliva-claro);
+  color: var(--texto);
+  background: #f8f8f3;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancel-button:hover {
+  background: #ecefe7;
+}
+
+.submit-button,
+.save-button {
+  padding: 10px 24px;
+  background: var(--oliva);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-button:hover,
+.save-button:hover {
+  background: #5a7a1f;
+}
+
+
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.entry-list-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--texto-sec);
+  border: 1px dashed var(--card-border);
+  border-radius: 14px;
+}
+
+
+.entry-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: 0.2s;
+  animation: fadeIn 0.3s ease;
+}
+
+.entry-card:hover {
+  border-color: var(--oliva);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.10);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--card-border);
+  padding-bottom: 12px;
+}
+
+.entry-date {
+  font-weight: 700;
+  color: var(--oliva);
+}
+
+
+.entry-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button,
+.delete-button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background: #fafaf5;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.2s;
+}
+
+.edit-button:hover {
+  background: var(--oliva);
+  color: white;
+  border-color: var(--oliva);
+}
+
+.delete-button:hover {
+  background: #d9534f;
+  color: white;
+  border-color: #d9534f;
+}
+
+
+.entry-content {
+  font-size: 1rem;
+  color: var(--texto);
+  line-height: 1.6;
+  margin-bottom: 16px;
+  white-space: pre-wrap;
+}
+
+
+.entry-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.entry-tag {
+  padding: 6px 14px;
+  background: var(--oliva);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+
+.entry-footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--card-border);
+  color: var(--texto-sec);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .entry-form-card,
+  .entry-card {
+    padding: 20px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .cancel-button,
+  .submit-button,
+  .save-button {
+    width: 100%;
+  }
+}
